@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>O que Larissa está fazendo agora?</title>
+</head>
+<body style="font-family: Arial; text-align: center; margin-top: 100px;">
+
+<h1>O que Larissa está fazendo agora?</h1>
+
+<h2 id="status">Trabalhando 📊</h2>
+
+<input type="text" id="novoStatus" placeholder="Digite o que você está fazendo">
+<br><br>
+
+<button onclick="atualizar()" style="padding:10px 20px; font-size:16px;">
+Atualizar
+</button>
+
+<script>
+function atualizar() {
+  var texto = document.getElementById("novoStatus").value;
+  document.getElementById("status").innerText = texto;
+}
+</script>
+
+</body>
+</html>
